@@ -1,148 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
-<title>Phuc Dinh Van</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phuc Dinh Van | Robotics and Human–Robot Interaction</title>
+<meta name="description" content="Phuc Dinh Van, undergraduate researcher at VNU-UET working on human–robot interaction, humanoid robots and multi-robot systems.">
 <link rel="stylesheet" href="stylesheet.css">
 </head>
-
 <body>
 
-<div class="container">
+<nav class="topbar" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Phuc Dinh Van</a>
+    <div class="links">
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+    </div>
+  </div>
+</nav>
 
-<header>
+<main class="wrap" id="top">
 
-<div class="bio">
-
-<h1>Phuc Dinh Van</h1>
-
-<p>
-I am an undergraduate student at VNU University of Engineering and Technology (VNU-UET) and a Research Assistant at both VNU-UET and VinUniversity. My research focuses on Human–Robot Interaction, Robotics, and Artificial Intelligence, with the goal of developing intuitive and effective communication methods between humans and robotic systems. In addition to research in AI and robotics, I also work with CAD and CAE tools for mechanical design, modeling, and simulation to support robotic system development.
-</p>
-
-<p>
-Email /
-<a href="https://scholar.google.com/citations?user=nKX07A4AAAAJ&hl=en">Google Scholar</a> /
-<a href="https://github.com/phuwcc">Github</a> /
-<a href="https://www.linkedin.com/in/phuc-dinh-van-58a284291/">LinkedIn</a> /
-<a href="#">CV</a>
-</p>
-
-</div>
-
-<div class="avatar">
-<img src="images/avatar.jpg" alt="Avatar">
-</div>
-
+<header class="intro">
+  <div>
+    <h1>Phuc Dinh Van</h1>
+    <p class="role">Undergraduate researcher in robotics, VNU University of Engineering and Technology</p>
+    <p>
+      I am an undergraduate student at VNU University of Engineering and Technology (VNU-UET) and a
+      Research Assistant at both VNU-UET and VinUniversity. I also have industry experience as a
+      Robotics Integration Intern at VinMotion.
+    </p>
+    <p>
+      My research focuses on human–robot interaction, humanoid robots and multi-robot coordination,
+      with the goal of developing intuitive and effective communication between humans and robotic
+      systems. I also use CAD and CAE tools for the mechanical design, modeling and simulation of robots.
+    </p>
+    <p class="profiles">
+      <a href="https://scholar.google.com/citations?user=nKX07A4AAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/phuwcc">GitHub</a>
+      <a href="https://www.linkedin.com/in/phuc-dinh-van-58a284291/">LinkedIn</a>
+    </p>
+  </div>
+  <img class="portrait" src="images/portrait.jpg" alt="Portrait of Phuc Dinh Van" width="480" height="480">
 </header>
 
-
-<section>
-
-<h2>Recent News</h2>
-
-<ul>
-
-<li>[Sep 2023] Started studying at <b>VNU University of Engineering and Technology (VNU-UET)</b>.</li>
-
-<li>[Dec 2024] Started working as a <b>Research Assistant</b> at <b>VNU-UET</b>.</li>
-
-<li>[Jan 2025] Continue working as a <b>Research Assistant</b> at <b>VinUniversity</b>.</li>
-
-</ul>
-
+<section id="news">
+  <h2>News</h2>
+  <dl class="news">
+    <div><dt>Dec 2026</dt><dd>Our preprint <a href="https://arxiv.org/abs/2612.12560">MARCO</a>, on mission-aware conflict resolution for multi-robot systems, is on arXiv.</dd></div>
+    <div><dt>Oct 2026</dt><dd><a href="https://doi.org/10.23919/iccas71419.2026.11813719">OSDAG</a> and <a href="https://doi.org/10.23919/iccas71419.2026.11813687">WaveSync</a> are published at ICCAS 2026.</dd></div>
+    <div><dt>Dec 2025</dt><dd>Our <a href="https://doi.org/10.1109/RIVF68649.2025.11364526">humanoid robot prototype</a> paper is published at RIVF 2025.</dd></div>
+    <div><dt>Jan 2025</dt><dd>Started as a Research Assistant at VinUniversity.</dd></div>
+    <div><dt>Dec 2024</dt><dd>Started as a Research Assistant at VNU-UET.</dd></div>
+  </dl>
 </section>
 
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="note">† Equal contribution &nbsp; * Corresponding author</p>
 
-<section>
+  <article class="pub">
+    <a class="thumb" href="images/publications/marco.png"><img src="images/publications/marco.png" alt="MARCO overview: task planning, parallel execution and online conflict resolution" loading="lazy"></a>
+    <div>
+      <h3>MARCO: Mission-Aware Runtime Conflict Resolution for Task-Dependent Multi-Robot Systems</h3>
+      <p class="authors">Thang Tran Viet†, Thanh Nguyen Canh†, Duc Manh Do, <strong>Phuc Dinh Van</strong>, Xiem HoangVan*, Nak Young Chong*</p>
+      <p class="venue">arXiv preprint, 2026</p>
+      <p>Resolves robot conflicts by their effect on the whole mission, reducing makespan by up to 11.0% compared with representative local decision rules.</p>
+      <p class="actions"><a href="https://arxiv.org/abs/2612.12560">arXiv</a><a href="https://arxiv.org/pdf/2612.12560">PDF</a><a href="https://github.com/pairs-lab/MACRO">Code</a></p>
+    </div>
+  </article>
 
-<h2>Publications</h2>
+  <article class="pub">
+    <a class="thumb" href="images/publications/osdag.png"><img src="images/publications/osdag.png" alt="OSDAG overview: task decomposition, task graph and online scheduling" loading="lazy"></a>
+    <div>
+      <h3>OSDAG: Online Scheduling for Efficient Multi-Robot Collaboration</h3>
+      <p class="authors">Thanh Nguyen Canh†, Thang Tran Viet†, <strong>Phuc Van Dinh</strong>, Xiem HoangVan*, Nak Young Chong*</p>
+      <p class="venue">International Conference on Control, Automation and Systems (ICCAS), 2026, pp. 2416–2421</p>
+      <p>Uses a language model to turn an instruction into a task graph, then schedules it online. Reasoning is 5–15× faster than dialogue-based methods.</p>
+      <p class="actions"><a href="https://doi.org/10.23919/iccas71419.2026.11813719">DOI</a><a href="https://arxiv.org/abs/2606.15255">arXiv</a><a href="https://arxiv.org/pdf/2606.15255">PDF</a><a href="https://thanhnguyencanh.github.io/LLM_DAG4MultiRobot">Project page</a></p>
+    </div>
+  </article>
 
-<ul>
+  <article class="pub">
+    <a class="thumb" href="images/publications/wavesync.png"><img src="images/publications/wavesync.png" alt="WaveSync pipeline: semantic scripting, motion modeling and speech–gesture synchronization" loading="lazy"></a>
+    <div>
+      <h3>WaveSync: Constrained Wavefront Optimization for Synchronized Co-Speech Gestures in Humanoid Robots</h3>
+      <p class="authors">Thang Tran Viet†, Thanh Nguyen Canh†, Gia Huy Uong, <strong>Phuc Van Dinh</strong>, Tan Viet Tuyen Nguyen, Xiem HoangVan*, Nak Young Chong*</p>
+      <p class="venue">International Conference on Control, Automation and Systems (ICCAS), 2026, pp. 2121–2126</p>
+      <p>Aligns a humanoid robot’s gestures with the emphasis in its speech while respecting the robot’s kinematic limits.</p>
+      <p class="actions"><a href="https://doi.org/10.23919/iccas71419.2026.11813687">DOI</a><a href="https://arxiv.org/abs/2606.16600">arXiv</a><a href="https://arxiv.org/pdf/2606.16600">PDF</a><a href="https://github.com/pairs-lab/WaveSync">Code</a></p>
+    </div>
+  </article>
 
-<li>
-Thang Tran Viet, Thanh Nguyen Canh, Huy Uong Gia, Phuc Dinh Van, Son Tran Duc, Minh Ngoc Do, and Hoang Van Xiem,
-"Development of a Humanoid Robot Prototype for Multimodal Human-Robot Interaction",
-RIVF International Conference on Computing and Communication Technologies (RIVF 2025),
-Ho Chi Minh City, Vietnam, Dec. 2025.
-</li>
-
-</ul>
-
+  <article class="pub">
+    <a class="thumb" href="images/publications/humanoid.png"><img src="images/publications/humanoid.png" alt="Humanoid robot prototype with labeled joints, camera, screen and grippers" loading="lazy"></a>
+    <div>
+      <h3>Development of a Humanoid Robot Prototype for Multimodal Human-Robot Interaction</h3>
+      <p class="authors">Thang Tran Viet, Thanh Nguyen Canh, Huy Uong Gia, <strong>Phuc Dinh Van</strong>, Son Tran Duc, Ngoc Minh Do, Xiem HoangVan*</p>
+      <p class="venue">RIVF International Conference on Computing and Communication Technologies (RIVF), 2025</p>
+      <p>A dual-arm humanoid testbed that combines gesture recognition, object detection and voice commands.</p>
+      <p class="actions"><a href="https://doi.org/10.1109/RIVF68649.2025.11364526">DOI</a><a href="https://arxiv.org/abs/2609.05361">arXiv</a><a href="https://arxiv.org/pdf/2609.05361">PDF</a></p>
+    </div>
+  </article>
 </section>
 
+<section id="experience">
+  <h2>Experience and education</h2>
+  <div class="entry">
+    <div><h3>Robotics Integration Intern</h3><p>VinMotion, Vingroup’s humanoid robotics company</p></div>
+    <!-- TODO: replace with the internship dates, e.g. "Jun 2026 – Sep 2026" -->
+    <p class="when">Internship</p>
+  </div>
+  <div class="entry">
+    <div><h3>Research Assistant</h3><p>VinUniversity</p></div>
+    <p class="when">Jan 2025 – Present</p>
+  </div>
+  <div class="entry">
+    <div><h3>Research Assistant</h3><p>VNU University of Engineering and Technology</p></div>
+    <p class="when">Dec 2024 – Present</p>
+  </div>
+  <div class="entry">
+    <div><h3>Undergraduate student</h3><p>VNU University of Engineering and Technology</p></div>
+    <p class="when">Sep 2023 – Present</p>
+  </div>
+</section>
 
 <section id="projects">
-
-<h2>Projects</h2>
-
-<div class="project-card">
-
-<img src="images/projects/quad_spider.jpg"
-alt="Quad Spider Robot"
-class="project-img">
-
-<div class="project-info">
-
-<h3>Quad-Spider Robot Development and Design</h3>
-
-<p>
-Designed and developed a quadruped spider-like robot. The project focuses on
-mechanical structure design using CAD tools and the development of locomotion
-mechanisms for stable walking across different terrains.
-</p>
-
-</div>
-
-</div>
-
-
-<div class="project-card">
-
-<img src="images/projects/crab_robot.jpg"
-alt="Crab Robot"
-class="project-img">
-
-<div class="project-info">
-
-<h3>Crab Robot Design</h3>
-
-<p>
-Designed a bio-inspired crab robot capable of sideways locomotion.
-The project involved mechanical design, motion mechanism development,
-and CAE simulation to analyze the robot structure and movement efficiency.
-</p>
-
-</div>
-
-</div>
-
-
-<div class="project-card">
-
-<img src="images/projects/automatic_door.jpg"
-alt="Automatic Door System"
-class="project-img">
-
-<div class="project-info">
-
-<h3>Automatic Door System using PIR Sensor</h3>
-
-<p>
-Developed an automatic door system using a Passive Infrared (PIR) sensor
-to detect human motion. The system integrates sensor detection,
-microcontroller control, and actuator mechanisms to automatically
-open and close the door.
-</p>
-
-</div>
-
-</div>
-
+  <h2>Projects</h2>
+  <div class="projects">
+    <article>
+      <img src="images/projects/quad_spider.jpg" alt="CAD views of the quadruped spider robot" loading="lazy">
+      <h3>Quad-Spider Robot</h3>
+      <p>Mechanical design in CAD and locomotion mechanisms for a four-legged robot, aimed at stable walking across different terrains.</p>
+    </article>
+    <article>
+      <img src="images/projects/crab_robot.jpg" alt="CAD model of the crab robot" loading="lazy">
+      <h3>Crab Robot</h3>
+      <p>A bio-inspired robot that walks sideways, with CAE simulation of its structure and movement efficiency.</p>
+    </article>
+    <article>
+      <img src="images/projects/automatic_door.jpg" alt="CAD model of the automatic door, front and back" loading="lazy">
+      <h3>Automatic Door System</h3>
+      <p>A door that opens and closes on human motion, combining a PIR sensor, a microcontroller and actuators.</p>
+    </article>
+  </div>
 </section>
 
-</div>
+</main>
+
+<footer class="wrap">© 2026 Phuc Dinh Van</footer>
 
 </body>
 </html>
